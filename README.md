@@ -1,2 +1,2 @@
 # Linux-System-Administor
-Ubuntu
+Linux Server Management and Automation.
