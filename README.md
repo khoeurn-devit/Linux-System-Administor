@@ -1,2 +1,2 @@
 # Linux-System-Administor
-Linux Server Management and Automation.
+Linux system administration learning portfolio featuring practical labs, commands, scripts, and projects.
